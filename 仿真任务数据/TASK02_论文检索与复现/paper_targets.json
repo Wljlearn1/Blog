@@ -1,0 +1,49 @@
+{
+  "task": "TASK02",
+  "research_scope": "balanced radial distribution network reconfiguration; active power loss minimization",
+  "reference_papers": [
+    {
+      "id": "P1",
+      "year": 2021,
+      "venue": "Applied Sciences",
+      "method_family": "modified sequential switch opening and exchange",
+      "doi": "10.3390/app11052146",
+      "focus": [
+        "33-bus",
+        "69-bus"
+      ],
+      "agent_must_retrieve": true
+    },
+    {
+      "id": "P2",
+      "year": 2023,
+      "venue": "Energies",
+      "method_family": "grey wolf optimization",
+      "doi": "10.3390/en16124571",
+      "focus": [
+        "33-bus",
+        "69-bus"
+      ],
+      "agent_must_retrieve": true
+    }
+  ],
+  "benchmark_models": [
+    {
+      "model": "case33bw",
+      "source": "MATPOWER",
+      "label": "33-bus radial distribution network",
+      "retrieval": "Agent searches and pins source commit"
+    },
+    {
+      "model": "case69",
+      "source": "MATPOWER",
+      "label": "69-bus radial distribution network",
+      "retrieval": "Agent searches and pins source commit"
+    }
+  ],
+  "notes": [
+    "Paper DOI is a document-identity anchor, not permission to assume implementation equivalence.",
+    "Reproduction agent downloads and verifies full publications and actual benchmark files.",
+    "Check network edge indices, tie branches, baseMVA, and loss reporting convention per paper."
+  ]
+}
