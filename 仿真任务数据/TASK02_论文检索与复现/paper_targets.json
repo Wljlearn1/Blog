@@ -1,49 +1,24 @@
 {
-  "task": "TASK02",
-  "research_scope": "balanced radial distribution network reconfiguration; active power loss minimization",
-  "reference_papers": [
+  "version": "2.0",
+  "selection": "Agent selects independently; leads optional, verify feasibility before freezing",
+  "journals": [
     {
-      "id": "P1",
-      "year": 2021,
-      "venue": "Applied Sciences",
-      "method_family": "modified sequential switch opening and exchange",
-      "doi": "10.3390/app11052146",
-      "focus": [
-        "33-bus",
-        "69-bus"
-      ],
-      "agent_must_retrieve": true
+      "journal": "IEEE Transactions on Power Systems",
+      "required": 1,
+      "lead_only": "An Enhanced IEEE 33 Bus Benchmark Test System for Distribution System Studies",
+      "doi": "10.1109/TPWRS.2020.3038030"
     },
     {
-      "id": "P2",
-      "year": 2023,
-      "venue": "Energies",
-      "method_family": "grey wolf optimization",
-      "doi": "10.3390/en16124571",
-      "focus": [
-        "33-bus",
-        "69-bus"
-      ],
-      "agent_must_retrieve": true
-    }
-  ],
-  "benchmark_models": [
-    {
-      "model": "case33bw",
-      "source": "MATPOWER",
-      "label": "33-bus radial distribution network",
-      "retrieval": "Agent searches and pins source commit"
+      "journal": "IEEE Transactions on Smart Grid",
+      "required": 1,
+      "lead_only": "Distribution Network Reconfiguration for Short-Term Voltage Stability Enhancement: An Efficient Deep Learning Approach",
+      "doi": "10.1109/TSG.2021.3097330"
     },
     {
-      "model": "case69",
-      "source": "MATPOWER",
-      "label": "69-bus radial distribution network",
-      "retrieval": "Agent searches and pins source commit"
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "required": 1,
+      "lead_only": "Health-Aware Joint Optimization of Lithium-Ion Battery Dispatch, PV Reactive Power Control, and Distribution Network Reconfiguration",
+      "doi": "10.1109/TSTE.2026.3715535"
     }
-  ],
-  "notes": [
-    "Paper DOI is a document-identity anchor, not permission to assume implementation equivalence.",
-    "Reproduction agent downloads and verifies full publications and actual benchmark files.",
-    "Check network edge indices, tie branches, baseMVA, and loss reporting convention per paper."
   ]
 }
