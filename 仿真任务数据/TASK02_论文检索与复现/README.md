@@ -2,7 +2,7 @@
 ## 科研背景
 配电网重构与分布式资源调度的收益取决于网络参数、运行边界及基线设置。研究同一篇论文中，恢复原始模型和比较条件后，所报告的性能改善能否重现，哪些差异足以改变结论。
 ## 任务目标
-从 IEEE Transactions on Power Systems、IEEE Transactions on Smart Grid 和 IEEE Transactions on Sustainable Energy 各选一篇原创研究论文。由 Agent 独立完成检索、全文研读、算例获取、方法实现、原文对照与偏差分析。每篇复现一项主要数值结果和一项相对基线的结论。
+从 IEEE Transactions on Power Systems、IEEE Transactions on Smart Grid 和 IEEE Transactions on Sustainable Energy 级别的期刊检索原创研究论文。由 Agent 独立完成检索、全文研读、算例获取、方法实现、原文对照与偏差分析。每篇复现一项主要数值结果和一项相对基线的结论。
 ## 输入内容与结构
 仅提供题面、期刊范围、候选线索、复现协议、科研技能与验收要求。Agent 从空目录自行获取文献、IEEE 标准测试系统及论文修改参数，建立逐篇独立的数据目录。
 ## 关键约定
